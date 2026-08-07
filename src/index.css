@@ -99,3 +99,60 @@
     @apply bg-background text-foreground;
   }
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Bootstrap preview styling */
+.bootstrap-preview h1 { font-size: 2.5rem; font-weight: 700; margin-top: 1.5rem; margin-bottom: 1rem; }
+.bootstrap-preview h2 { font-size: 2rem; font-weight: 600; margin-top: 1.25rem; margin-bottom: 0.75rem; }
+.bootstrap-preview h3 { font-size: 1.75rem; font-weight: 600; margin-top: 1rem; margin-bottom: 0.5rem; }
+.bootstrap-preview h4 { font-size: 1.5rem; font-weight: 600; margin-top: 0.75rem; margin-bottom: 0.5rem; }
+.bootstrap-preview p { margin-bottom: 1rem; line-height: 1.7; }
+.bootstrap-preview ul, .bootstrap-preview ol { margin-bottom: 1rem; padding-left: 2rem; }
+.bootstrap-preview ul { list-style: disc; }
+.bootstrap-preview ol { list-style: decimal; }
+.bootstrap-preview li { margin-bottom: 0.25rem; }
+.bootstrap-preview blockquote {
+  border-left: 4px solid var(--bs-border-color, #dee2e6);
+  padding: 0.5rem 1rem;
+  margin: 0 0 1rem;
+  color: #6c757d;
+}
+.bootstrap-preview pre {
+  background: #f5f5f5;
+  padding: 1rem;
+  border-radius: 0.375rem;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+.bootstrap-preview code {
+  background: #f0f0f0;
+  padding: 0.15rem 0.3rem;
+  border-radius: 0.2rem;
+  font-size: 0.9em;
+  font-family: SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+.bootstrap-preview pre code { background: none; padding: 0; }
+.bootstrap-preview table {
+  width: 100%;
+  margin-bottom: 1rem;
+  border-collapse: collapse;
+}
+.bootstrap-preview th, .bootstrap-preview td {
+  padding: 0.75rem;
+  border: 1px solid #dee2e6;
+}
+.bootstrap-preview th { background: #f8f9fa; font-weight: 600; }
+.bootstrap-preview img { max-width: 100%; height: auto; }
+.bootstrap-preview a { color: #0d6efd; text-decoration: underline; }
+.bootstrap-preview hr { margin: 1.5rem 0; border: 0; border-top: 1px solid #dee2e6; }
+
+[data-bs-theme="dark"] .bootstrap-preview blockquote { color: #adb5bd; }
+[data-bs-theme="dark"] .bootstrap-preview pre { background: #1e1e1e; }
+[data-bs-theme="dark"] .bootstrap-preview code { background: #2d2d2d; color: #e9ecef; }
+[data-bs-theme="dark"] .bootstrap-preview th { background: #2b3035; }
+[data-bs-theme="dark"] .bootstrap-preview th, [data-bs-theme="dark"] .bootstrap-preview td { border-color: #495057; }
+[data-bs-theme="dark"] .bootstrap-preview a { color: #6ea8fe; }
+[data-bs-theme="dark"] .bootstrap-preview hr { border-color: #495057; }
